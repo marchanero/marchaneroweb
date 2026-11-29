@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T14:53:32.656Z",
+  "lastUpdated": "2026-11-29T14:52:54.252Z",
   "scrapingMethod": "ultra-optimized-v3-robust-pagination",
   "paginationInfo": {
     "totalPages": 0,
@@ -39,10 +39,10 @@
     "scholarId": "PCALePwAAAAJ"
   },
   "metrics": {
-    "totalCitations": 914,
+    "totalCitations": 915,
     "hIndex": 16,
     "i10Index": 23,
-    "citationsRecent": 879,
+    "citationsRecent": 880,
     "hIndexRecent": 16,
     "i10IndexRecent": 20,
     "citationsPerYear": [
@@ -76,7 +76,7 @@
       },
       {
         "year": 2026,
-        "citations": 205
+        "citations": 206
       }
     ]
   },
@@ -469,7 +469,7 @@
       ],
       "publication": "Heliyon, 2024",
       "year": 2024,
-      "citedBy": 23,
+      "citedBy": 24,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PCALePwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=PCALePwAAAAJ:TFP_iSt0sucC",
       "citedByLink": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6529929337580907042",
       "citationId": "PCALePwAAAAJ:TFP_iSt0sucC",
