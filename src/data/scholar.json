@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T14:10:59.249Z",
+  "lastUpdated": "2026-12-05T15:00:45.200Z",
   "scrapingMethod": "ultra-optimized-v3-robust-pagination",
   "paginationInfo": {
     "totalPages": 0,
@@ -39,10 +39,10 @@
     "scholarId": "PCALePwAAAAJ"
   },
   "metrics": {
-    "totalCitations": 917,
+    "totalCitations": 918,
     "hIndex": 16,
     "i10Index": 23,
-    "citationsRecent": 882,
+    "citationsRecent": 883,
     "hIndexRecent": 16,
     "i10IndexRecent": 20,
     "citationsPerYear": [
@@ -76,7 +76,7 @@
       },
       {
         "year": 2026,
-        "citations": 207
+        "citations": 208
       }
     ]
   },
@@ -130,7 +130,7 @@
       ],
       "publication": "Sensors 26 (8), 2491, 2026",
       "year": 2026,
-      "citedBy": 1,
+      "citedBy": 2,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PCALePwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=PCALePwAAAAJ:u_35RYKgDlwC",
       "citedByLink": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4919742203428875918",
       "citationId": "PCALePwAAAAJ:u_35RYKgDlwC",
