@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T00:08:57.016Z",
+  "lastUpdated": "2026-12-16T01:48:44.508Z",
   "scrapingMethod": "ultra-optimized-v3-robust-pagination",
   "paginationInfo": {
     "totalPages": 0,
@@ -39,10 +39,10 @@
     "scholarId": "PCALePwAAAAJ"
   },
   "metrics": {
-    "totalCitations": 920,
+    "totalCitations": 922,
     "hIndex": 16,
     "i10Index": 23,
-    "citationsRecent": 885,
+    "citationsRecent": 887,
     "hIndexRecent": 16,
     "i10IndexRecent": 20,
     "citationsPerYear": [
@@ -72,11 +72,11 @@
       },
       {
         "year": 2025,
-        "citations": 246
+        "citations": 244
       },
       {
         "year": 2026,
-        "citations": 210
+        "citations": 214
       }
     ]
   },
@@ -974,7 +974,7 @@
       ],
       "publication": "Applied Sciences 11 (20), 9508, 2021",
       "year": 2021,
-      "citedBy": 101,
+      "citedBy": 103,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PCALePwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=PCALePwAAAAJ:kNdYIx-mwKoC",
       "citedByLink": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4485305786774461650",
       "citationId": "PCALePwAAAAJ:kNdYIx-mwKoC",
