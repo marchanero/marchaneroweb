@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T11:51:49.411Z",
+  "lastUpdated": "2026-12-19T11:21:16.060Z",
   "scrapingMethod": "ultra-optimized-v3-robust-pagination",
   "paginationInfo": {
     "totalPages": 0,
@@ -39,10 +39,10 @@
     "scholarId": "PCALePwAAAAJ"
   },
   "metrics": {
-    "totalCitations": 924,
+    "totalCitations": 926,
     "hIndex": 16,
     "i10Index": 23,
-    "citationsRecent": 889,
+    "citationsRecent": 891,
     "hIndexRecent": 16,
     "i10IndexRecent": 20,
     "citationsPerYear": [
@@ -76,7 +76,7 @@
       },
       {
         "year": 2026,
-        "citations": 214
+        "citations": 216
       }
     ]
   },
@@ -489,7 +489,7 @@
       ],
       "publication": "International Clinical Psychopharmacology Decision, 2024",
       "year": 2024,
-      "citedBy": 6,
+      "citedBy": 7,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PCALePwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=PCALePwAAAAJ:JV2RwH3_ST0C",
       "citedByLink": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14691130935049618203",
       "citationId": "PCALePwAAAAJ:JV2RwH3_ST0C",
@@ -974,7 +974,7 @@
       ],
       "publication": "Applied Sciences 11 (20), 9508, 2021",
       "year": 2021,
-      "citedBy": 103,
+      "citedBy": 104,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PCALePwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=PCALePwAAAAJ:kNdYIx-mwKoC",
       "citedByLink": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4485305786774461650",
       "citationId": "PCALePwAAAAJ:kNdYIx-mwKoC",
