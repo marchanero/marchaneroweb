@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T13:03:07.271Z",
+  "lastUpdated": "2026-12-25T12:55:38.552Z",
   "scrapingMethod": "ultra-optimized-v3-robust-pagination",
   "paginationInfo": {
     "totalPages": 0,
@@ -39,10 +39,10 @@
     "scholarId": "PCALePwAAAAJ"
   },
   "metrics": {
-    "totalCitations": 933,
+    "totalCitations": 935,
     "hIndex": 16,
     "i10Index": 23,
-    "citationsRecent": 898,
+    "citationsRecent": 900,
     "hIndexRecent": 16,
     "i10IndexRecent": 20,
     "citationsPerYear": [
@@ -68,7 +68,7 @@
       },
       {
         "year": 2024,
-        "citations": 167
+        "citations": 168
       },
       {
         "year": 2025,
@@ -76,7 +76,7 @@
       },
       {
         "year": 2026,
-        "citations": 222
+        "citations": 223
       }
     ]
   },
@@ -278,7 +278,7 @@
       ],
       "publication": "International Journal of Human–Computer Interaction 41 (16), 10143-10162, 2025",
       "year": 2025,
-      "citedBy": 20,
+      "citedBy": 21,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PCALePwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=PCALePwAAAAJ:blknAaTinKkC",
       "citedByLink": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3662465721335290411",
       "citationId": "PCALePwAAAAJ:blknAaTinKkC",
@@ -935,7 +935,7 @@
       ],
       "publication": "Machine learning techniques for arousal classification from electrodermal …, 2022",
       "year": 2022,
-      "citedBy": 8,
+      "citedBy": 9,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PCALePwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=PCALePwAAAAJ:BqipwSGYUEgC",
       "citedByLink": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12473849766804691489",
       "citationId": "PCALePwAAAAJ:BqipwSGYUEgC",
@@ -1288,10 +1288,10 @@
       "2019": 37,
       "2020": 131,
       "2021": 107,
-      "2022": 377,
+      "2022": 378,
       "2023": 112,
       "2024": 61,
-      "2025": 32,
+      "2025": 33,
       "2026": 5
     },
     "careerSpan": 9,
@@ -1301,7 +1301,7 @@
   },
   "summary": {
     "totalPublications": 62,
-    "totalCitations": 933,
+    "totalCitations": 935,
     "hIndex": 16,
     "i10Index": 23,
     "avgCitationsPerPaper": 15,
