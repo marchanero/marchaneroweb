@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T12:29:58.971Z",
+  "lastUpdated": "2026-12-28T15:20:14.273Z",
   "scrapingMethod": "ultra-optimized-v3-robust-pagination",
   "paginationInfo": {
     "totalPages": 0,
@@ -39,10 +39,10 @@
     "scholarId": "PCALePwAAAAJ"
   },
   "metrics": {
-    "totalCitations": 938,
+    "totalCitations": 941,
     "hIndex": 16,
     "i10Index": 23,
-    "citationsRecent": 903,
+    "citationsRecent": 906,
     "hIndexRecent": 16,
     "i10IndexRecent": 20,
     "citationsPerYear": [
@@ -64,11 +64,11 @@
       },
       {
         "year": 2023,
-        "citations": 130
+        "citations": 131
       },
       {
         "year": 2024,
-        "citations": 170
+        "citations": 169
       },
       {
         "year": 2025,
@@ -76,7 +76,7 @@
       },
       {
         "year": 2026,
-        "citations": 224
+        "citations": 227
       }
     ]
   },
@@ -278,7 +278,7 @@
       ],
       "publication": "International Journal of Human–Computer Interaction 41 (16), 10143-10162, 2025",
       "year": 2025,
-      "citedBy": 21,
+      "citedBy": 22,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PCALePwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=PCALePwAAAAJ:blknAaTinKkC",
       "citedByLink": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3662465721335290411",
       "citationId": "PCALePwAAAAJ:blknAaTinKkC",
@@ -588,7 +588,7 @@
       ],
       "publication": "Computers & Industrial Engineering 183, 109549, 2023",
       "year": 2023,
-      "citedBy": 56,
+      "citedBy": 57,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PCALePwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=PCALePwAAAAJ:hFOr9nPyWt4C",
       "citedByLink": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1095520988981170505",
       "citationId": "PCALePwAAAAJ:hFOr9nPyWt4C",
@@ -766,7 +766,7 @@
       ],
       "publication": "Sensors 22 (22), 8886, 2022",
       "year": 2022,
-      "citedBy": 46,
+      "citedBy": 47,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PCALePwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=PCALePwAAAAJ:dhFuZR0502QC",
       "citedByLink": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13609103185694218187",
       "citationId": "PCALePwAAAAJ:dhFuZR0502QC",
@@ -1288,10 +1288,10 @@
       "2019": 37,
       "2020": 131,
       "2021": 108,
-      "2022": 380,
-      "2023": 112,
+      "2022": 381,
+      "2023": 113,
       "2024": 61,
-      "2025": 33,
+      "2025": 34,
       "2026": 5
     },
     "careerSpan": 9,
@@ -1301,7 +1301,7 @@
   },
   "summary": {
     "totalPublications": 62,
-    "totalCitations": 938,
+    "totalCitations": 941,
     "hIndex": 16,
     "i10Index": 23,
     "avgCitationsPerPaper": 15,
